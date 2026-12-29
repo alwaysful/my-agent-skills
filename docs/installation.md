@@ -16,6 +16,8 @@ cp -r my-agent-skills/adapters/claude/* ~/.claude/skills/
 - 하나만 설치하려면 `*` 대신 스킬 이름을 쓴다.
 - 한 프로젝트에서만 쓰려면 그 프로젝트의 `.claude/skills/`에 복사한다.
 
+- `concept-workbook`은 설치한 뒤 `[내 문제 목록 시트 주소]`를 자기 구글 시트 주소로 바꾼다. 시트가 없으면 그 항목을 지운다. 이미 쓰고 있는 concept-workbook에는 덮어쓰지 않는다. 시트 주소가 지워진다.
+
 **Claude 앱**: SKILL.md를 대화에 첨부하고 "이 스킬을 저장하게 해 줘"라고 한 뒤, 나오는 카드에서 저장한다. 카드에는 SKILL.md만 저장된다.
 
 ## ChatGPT

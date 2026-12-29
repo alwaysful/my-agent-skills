@@ -10,8 +10,10 @@
 | session-to-skill | 있음 | 있음, 실행 시험 안 함 | 있음, 실행 시험 안 함 |
 | vocab-list-maker | 있음 | 없음 | 없음 |
 | stem-solution-guide | 있음 | 없음 | 없음 |
+| stem-answer-check | 있음 | 없음 | 없음 |
+| concept-workbook | 있음 | 없음 | 없음 |
 
-`vocab-list-maker`는 파이썬 스크립트로 단어 목록과 글꼴을 인터넷에서 받아 PDF를 만든다. 스크립트가 인터넷에 접속하지 못하는 서비스에서는 그대로 쓸 수 없다.
+`vocab-list-maker`는 파이썬 스크립트로 단어 목록과 글꼴을 인터넷에서 받아 PDF를 만든다. 스크립트가 인터넷에 접속하지 못하는 서비스에서는 그대로 쓸 수 없다. `concept-workbook`도 PDF를 만들 때 파이썬, Chromium, 인터넷이 필요하다.
 
 ## 서비스별 차이
 
