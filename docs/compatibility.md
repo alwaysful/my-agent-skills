@@ -8,6 +8,7 @@
 |---|---|---|---|
 | find-skills | 있음 | 있음, 실행 시험 안 함 | 있음, 실행 시험 안 함 |
 | session-to-skill | 있음 | 있음, 실행 시험 안 함 | 있음, 실행 시험 안 함 |
+| math-photo-to-latex | 있음, 실제 사진 시험 안 함 | 없음 | 있음, 실행 시험 안 함 |
 | vocab-list-maker | 있음 | 없음 | 없음 |
 | stem-solution-guide | 있음 | 없음 | 없음 |
 | stem-answer-check | 있음 | 없음 | 없음 |

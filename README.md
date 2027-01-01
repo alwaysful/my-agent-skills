@@ -13,6 +13,7 @@
 |---|---|---|---|---|---|
 | find-skills | 작업에 맞는 스킬을 찾아 확인하고 추천한다 | [core](core/find-skills/SKILL.md) | [claude](adapters/claude/find-skills/) | [chatgpt](adapters/chatgpt/find-skills/) | [gemini](adapters/gemini/find-skills/) |
 | session-to-skill | 지금까지 한 작업을 돌아보고, 다시 쓸 스킬을 제안해 승낙받은 뒤 만든다 | [core](core/session-to-skill/SKILL.md) | [claude](adapters/claude/session-to-skill/) | [chatgpt](adapters/chatgpt/session-to-skill/) | [gemini](adapters/gemini/session-to-skill/) |
+| math-photo-to-latex | 수식과 설명이 섞인 사진을 수식은 LaTeX로, 설명은 글로 옮긴다 | [core](core/math-photo-to-latex/SKILL.md) | [claude](adapters/claude/math-photo-to-latex/) | | [gemini](adapters/gemini/math-photo-to-latex/) |
 | vocab-list-maker | 현재 수준과 목표 수준을 묻고 급수별 외국어 단어장 PDF를 만든다 | | [claude](adapters/claude/vocab-list-maker/) | | |
 | stem-solution-guide | 수학·과학 문제 파일을 단계별로 풀고 검산해 해설을 쓴다 | | [claude](adapters/claude/stem-solution-guide/) | | |
 | stem-answer-check | 수학·과학·공학 문제의 답을 코드와 다른 방법으로 다시 풀어 검산한다 | | [claude](adapters/claude/stem-answer-check/) | | |
